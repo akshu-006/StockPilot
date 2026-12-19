@@ -44,3 +44,13 @@ Python Internship Project
 
 ## Project Title
 StockPilot – Inventory Control Application
+
+## Live Application
+
+The StockPilot application is deployed using Streamlit Cloud.
+
+**Live Demo:** https://stockpilot-akshu.streamlit.app
+
+**GitHub Repository:** https://github.com/akshu-006/StockPilot
+
+You can access the application through the live demo link and explore its inventory management features.
